@@ -1,0 +1,118 @@
+/* ===== LAYOUT UTAMA ===== */
+body {
+    background-color: #f4f6f9;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    padding-top: 70px; /* tinggi navbar */
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+    overflow-y: auto;
+}
+
+.sidebar .nav-link {
+    color: #adb5bd;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 2px 10px;
+    transition: all 0.2s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: #fff;
+    background-color: #0d6efd;
+}
+
+.sidebar .nav-link.active {
+    font-weight: 600;
+}
+
+/* Konten utama */
+.main-content {
+    margin-left: 240px;
+    padding: 85px 25px 25px 25px;
+    min-height: 100vh;
+}
+
+/* ===== KARTU STATISTIK DASHBOARD ===== */
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+/* ===== TABEL ===== */
+.table-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    overflow: hidden;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* ===== BADGE STATUS ===== */
+.badge-proses    { background-color: #ffc107; color: #000; }
+.badge-selesai   { background-color: #198754; color: #fff; }
+.badge-diambil   { background-color: #0d6efd; color: #fff; }
+.badge-batal     { background-color: #dc3545; color: #fff; }
+.badge-lunas     { background-color: #198754; color: #fff; }
+.badge-belum     { background-color: #dc3545; color: #fff; }
+
+/* ===== HALAMAN LOGIN ===== */
+.login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0d6efd 0%, #0a4abf 100%);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding-top: 0;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
